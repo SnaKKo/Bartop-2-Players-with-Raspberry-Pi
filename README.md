@@ -1,6 +1,6 @@
 # Bartop 2 Players with Raspberry Pi
 
-Plans, sources and notes of my Bartop Arcade: an arcade cabinet small enough to sit on a table, large enough to house the monitor and a 2-player control panel (no coin box).
+Plans, sources and notes of my bartop arcade: an arcade cabinet small enough to sit on a table, yet large enough to house the monitor and a 2-player control panel (no coin box).
 
 ![Preview](/photos/bartop_2_players_with_raspberry_pi.jpg?raw=true "Preview")
 
@@ -9,13 +9,13 @@ Plans, sources and notes of my Bartop Arcade: an arcade cabinet small enough to 
 * Wood cabinet (14 mm poplar plywood)
 * 17" LCD monitor
 * Stereo speakers
-* LED backlit marquee
+* LED-backlit marquee
 * Control panel for 2 players
 * Powered by Raspberry Pi with RetroPie
 
 ## Photos
 
-The construction steps and the finished bartop. Click a photo for the full size version.
+The construction steps and the finished bartop. Click a photo for the full-size version.
 
 | | | |
 |---|---|---|
@@ -31,8 +31,8 @@ I designed the cabinet with SketchUp, learning it along the way and taking into 
 
 ![Cabinet](/photos/cabinet.png?raw=true "Cabinet")
 
-* The cabinet is 50 cm wide. This is the only measure not shown in the plans, and it depends on the size of your monitor.
-* All the other measures are in the [cabinet PDF](/src/cabinet.pdf?raw=true) or can be derived from it.
+* The cabinet is 50 cm wide. This is the only measurement not shown in the plans, and it depends on the size of your monitor.
+* All the other measurements are in the [cabinet PDF](/src/cabinet.pdf?raw=true) or can be derived from it.
 * The control panel (A and B) can be opened for maintenance, and so can the rear door (between D and E).
 
 ## Control panel
@@ -63,7 +63,7 @@ Prices are what I paid in 2016.
 | 1 | 17" LCD monitor | Used, I got it for free | 0 € |
 | 2 | 14 mm poplar plywood panels | 80 x 80 cm and 150 x 50 cm | ~50 € |
 
-The arcade parts were bought on Arcade World UK. The decal on the LED backlit marquee was printed by Outsideprint: easy to use, fast and with great support.
+The arcade parts were bought from Arcade World UK. The decal on the LED-backlit marquee was printed by Outsideprint: easy to use, fast and with great support.
 
 ### Why the I-PAC 2
 
@@ -101,7 +101,7 @@ It's a keyboard encoder: you wire buttons and joysticks to the I-PAC 2 and plug 
 
 **The monitor doesn't turn on by itself when I power the bartop.**
 
-Not every monitor turns back on automatically when power comes back. Look for a setting like "auto power on" in the monitor menu.
+Not every monitor turns back on automatically when power is restored. Look for a setting like "auto power on" in the monitor menu.
 
 ## Sources
 
